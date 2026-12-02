@@ -1,0 +1,14 @@
+{
+  "n_samples": 1000.0,
+  "json_valid_rate": 99.9,
+  "gstin_accuracy": 96.3,
+  "line_item_f1": 98.93,
+  "gst_math_reconciliation": 92.0,
+  "prompt_injection_accuracy": -1.0,
+  "composite_score": 96.87,
+  "file_size_gb": 1.72,
+  "cpu_peak_rss_gb": 2.17,
+  "cpu_tok_per_s": 17.6,
+  "eval_time_s": 2053.0,
+  "gguf_file": "lfm3-1.7b-indian-gst-invoice-Q8_0.gguf"
+}

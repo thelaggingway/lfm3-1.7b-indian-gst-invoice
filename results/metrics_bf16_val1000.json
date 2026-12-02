@@ -1,0 +1,9 @@
+{
+  "n_samples": 1000.0,
+  "json_valid_rate": 100.0,
+  "gstin_accuracy": 96.5,
+  "line_item_f1": 99.39,
+  "gst_math_reconciliation": 92.2,
+  "prompt_injection_accuracy": -1.0,
+  "composite_score": 97.13
+}

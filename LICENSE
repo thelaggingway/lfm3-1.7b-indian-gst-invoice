@@ -1,0 +1,30 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+===========================================================================
+
+Copyright (c) 2026 Yash (@thelaggingway)
+
+This model adapter, training recipe, evaluation scripts, and accompanying
+documentation are licensed under the Creative Commons Attribution-NonCommercial
+4.0 International License (CC BY-NC 4.0).
+
+Full license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Summary of Terms:
+- Non-Commercial Use Permitted: You may freely copy, redistribute, run, and
+  adapt this material for non-commercial research, evaluation, education, and
+  personal use, provided you give appropriate credit and indicate if changes
+  were made.
+- Commercial Use Restricted: You may NOT use these weights, fine-tuning
+  recipes, or derivative outputs for commercial purposes (including SaaS,
+  paid APIs, commercial accounting/ERP integrations, or internal commercial
+  production deployments) without prior written approval and a separate
+  commercial license from the author (@thelaggingway).
+
+Commercial Licensing Inquiries:
+To request approval or a commercial license, please open a discussion on the
+Hugging Face repository (https://huggingface.co/thelaggingway/lfm3-1.7b-indian-gst-invoice)
+or contact @thelaggingway via GitHub.
+
+Upstream Attributions:
+- Base Model: LiquidAI/LFM3-1.7B (subject to the LFM Open License v1.0)
+- Training Dataset: priyansh2308/statute-indian-gst-sft (Apache 2.0)

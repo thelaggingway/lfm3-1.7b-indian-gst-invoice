@@ -1,0 +1,14 @@
+{
+  "n_samples": 1000.0,
+  "json_valid_rate": 99.7,
+  "gstin_accuracy": 96.2,
+  "line_item_f1": 98.55,
+  "gst_math_reconciliation": 91.8,
+  "prompt_injection_accuracy": -1.0,
+  "composite_score": 96.65,
+  "file_size_gb": 1.02,
+  "cpu_peak_rss_gb": 1.49,
+  "cpu_tok_per_s": 24.4,
+  "eval_time_s": 1630.9,
+  "gguf_file": "lfm3-1.7b-indian-gst-invoice-Q4_K_M.gguf"
+}
